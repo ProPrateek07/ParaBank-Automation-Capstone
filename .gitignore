@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# Eclipse project files
+.classpath
+.project
+.settings/
+.metadata/
+
+# Reports & Screenshots (auto-generated)
+reports/
+screenshots/
+test-output/
+bin/
+
+# OS files
+Thumbs.db
+.DS_Store 

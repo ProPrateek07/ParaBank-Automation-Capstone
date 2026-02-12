@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="ParaBank Automation Test Suite" parallel="false" thread-count="1" verbose="1">
+    
+    <test name="Regression Tests" preserve-order="true">
+        <classes>
+            <class name="runners.TestRunner"/>
+        </classes>
+    </test>
+    
+    <!-- You can also run smoke tests separately -->
+    <!-- 
+    <test name="Smoke Tests" preserve-order="true">
+        <classes>
+            <class name="runners.SmokeTestRunner"/>
+        </classes>
+    </test>
+    -->
+    
+</suite>

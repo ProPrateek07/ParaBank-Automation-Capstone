@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>standard</theme>
+        <encoding>UTF-8</encoding>
+        <protocol>https</protocol>
+        <documentTitle>ParaBank Automation Report</documentTitle>
+        <reportName>ParaBank Test Execution Report</reportName>
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+        <css>
+            <![CDATA[
+                .test-name { font-weight: bold; }
+                .screenshot { max-width: 100%; }
+            ]]>
+        </css>
+        <scripts>
+            <![CDATA[
+                // Custom JavaScript can be added here if needed
+            ]]>
+        </scripts>
+    </configuration>
+</extentreports>
